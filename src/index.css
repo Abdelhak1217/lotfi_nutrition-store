@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff5724;
+  --color-primary-dark: #e04110;
+  --color-background-light: #ffffff;
+  --color-background-alt: #f8f6f5;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f9fafb;
+  --color-text-main: #181210;
+  --color-text-muted: #8d695e;
+  --color-border-light: #f1f5f9;
+  --color-border-medium: #e2e8f0;
+  --font-display: "Lexend", sans-serif;
+  --font-body: "Lexend", sans-serif;
+
+  /* Slightly reduced font sizes for a more refined look */
+  --text-xs: 0.7rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.1875rem;
+  --text-2xl: 1.375rem;
+  --text-3xl: 1.75rem;
+  --text-4xl: 2.125rem;
+  --text-5xl: 2.75rem;
+  --text-6xl: 3.5rem;
+}
+
+:root.dark {
+  --color-background-light: #121212;
+  --color-background-alt: #1a1a1a;
+  --color-surface: #1e1e1e;
+  --color-surface-hover: #2a2a2a;
+  --color-text-main: #ffffff;
+  --color-text-muted: #a1a1aa;
+  --color-border-light: #2a2a2a;
+  --color-border-medium: #3f3f46;
+}
+
+body {
+  font-family: 'Lexend', sans-serif;
+  background-color: var(--color-background-light);
+  color: var(--color-text-main);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+:root.dark ::-webkit-scrollbar-track {
+  background: #121212;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d1d1; 
+  border-radius: 4px;
+}
+:root.dark ::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #888; 
+}
+:root.dark ::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
